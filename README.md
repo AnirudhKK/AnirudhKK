@@ -3,8 +3,6 @@
 
 <a href="https://in.linkedin.com/in/anirudh-kumar-kushwaha-242369191/">
 <img align="left" alt="Victor's LinkdeIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" /></a>
-<a href="https://www.instagram.com/awesome_humpty">
-  <img align="left" alt="Victor's instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" /></a>
   <br />
   <br />
 <h1>Hello! My name is Anirudh Kumar Kushwaha and I'm from Varanasi! I love to code and break stuff :) </h1>
