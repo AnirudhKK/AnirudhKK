@@ -1,8 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=AnirudhKK&label=PROFILE+VIEWS&style=flat)
 ### Hi there 👋
 
-<a href="https://twitter.com/AnirudhKumarKu5">
-<img align="left" alt="Anirudh | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" /></a>
 <a href="https://in.linkedin.com/in/anirudh-kumar-kushwaha-242369191/">
 <img align="left" alt="Victor's LinkdeIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" /></a>
 <a href="https://www.instagram.com/awesome_humpty">
