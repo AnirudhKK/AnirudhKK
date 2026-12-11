@@ -14,9 +14,6 @@
 - 💬 Ask me about anything, I am happy to help;
 - ⚡️ Fun-Fact: Anything is possible;
 
-
-![AnirudhKK's github stats](https://github-readme-stats.vercel.app/api?username=anirudhkk&show_icons=true&hide_border=true)
-
 <br />
 <br />
 ⭐️ From [AnirudhKK](https://github.com/anirudhkk)
